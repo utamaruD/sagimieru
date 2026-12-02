@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-02",
   "sources": [
     {
       "title": "金融庁「無登録で金融商品取引業を行う者の名称等について」",
@@ -19,6 +19,15 @@
       "domains": [],
       "kind": "crypto",
       "listedAt": "令和２年６月"
+    },
+    {
+      "name": "BeyonBank",
+      "matchNames": [
+        "beyonbank"
+      ],
+      "domains": [],
+      "kind": "crypto",
+      "listedAt": "令和８年11月"
     },
     {
       "name": "Binance",
@@ -1642,6 +1651,15 @@
       "listedAt": "令和6年2月"
     },
     {
+      "name": "eTakara",
+      "matchNames": [
+        "etakara"
+      ],
+      "domains": [],
+      "kind": "fx",
+      "listedAt": "令和8年11月"
+    },
+    {
       "name": "Etoile Filante Ltd.,Co.",
       "matchNames": [
         "etoilefilante",
@@ -2145,6 +2163,15 @@
       "domains": [],
       "kind": "fx",
       "listedAt": "平成25年6月"
+    },
+    {
+      "name": "Fxverge Ltd",
+      "matchNames": [
+        "fxverge"
+      ],
+      "domains": [],
+      "kind": "fx",
+      "listedAt": "令和8年11月"
     },
     {
       "name": "Ｇ－プロモーション株式会社",
@@ -2948,6 +2975,20 @@
       "domains": [],
       "kind": "fx",
       "listedAt": "平成27年6月"
+    },
+    {
+      "name": "Kizuna Capital、KizunaQuant、RikuCore",
+      "matchNames": [
+        "kizunacapital、kizunaquant、rikucore",
+        "bnymelloninvestmentmanagementjapan",
+        "バンクオブニューヨークメロン証券",
+        "第一種金融商品取引業",
+        "関東財務局長(金商)第147号",
+        "加入協会日本証券業協会、金融先物取引業協会、第二種金融商品取引業協会"
+      ],
+      "domains": [],
+      "kind": "fx",
+      "listedAt": "令和8年11月"
     },
     {
       "name": "Kizuna Holdings JP株式会社",
@@ -5265,6 +5306,16 @@
       "domains": [],
       "kind": "fx",
       "listedAt": "令和5年4月"
+    },
+    {
+      "name": "Ultima Markets (Mauritius)Ltd",
+      "matchNames": [
+        "ultimamarkets(mauritius",
+        "ultimamarkets"
+      ],
+      "domains": [],
+      "kind": "fx",
+      "listedAt": "令和8年11月"
     },
     {
       "name": "Ulutia.Ltd",
